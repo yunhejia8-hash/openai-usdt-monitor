@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
-  "updated_at_utc": "2026-12-18T02:29:50.517451+00:00",
+  "updated_at_utc": "2026-12-18T07:19:43.890831+00:00",
   "instrument": "OPENAI-USDT-SWAP",
   "tracking_start_utc": "2026-09-28T03:08:00+00:00",
   "historical_rows_preserved": 13,
-  "decision_samples_raw": 606,
-  "decision_samples": 606,
+  "decision_samples_raw": 607,
+  "decision_samples": 607,
   "actionable_observations_raw": 11,
   "actionable_samples": 11,
   "independent_signal_lifecycles": 7,
@@ -15,27 +15,27 @@
     "0.5": {
       "samples": 7,
       "win_rate": 0.7143,
-      "avg_return_pct": 4.850165
+      "avg_return_pct": 3.495934
     },
     "1": {
       "samples": 7,
       "win_rate": 0.5714,
-      "avg_return_pct": 4.76042
+      "avg_return_pct": 3.406189
     },
     "4": {
       "samples": 7,
       "win_rate": 0.7143,
-      "avg_return_pct": 4.829621
+      "avg_return_pct": 3.47539
     },
     "12": {
       "samples": 7,
       "win_rate": 0.5714,
-      "avg_return_pct": 4.746363
+      "avg_return_pct": 3.392132
     },
     "24": {
-      "samples": 6,
-      "win_rate": 0.6667,
-      "avg_return_pct": 5.580314
+      "samples": 7,
+      "win_rate": 0.7143,
+      "avg_return_pct": 3.47539
     }
   },
   "notes": [
@@ -128,23 +128,23 @@
       "24": {
         "status": "insufficient_samples",
         "probability_estimate": null,
-        "samples": 0,
+        "samples": 1,
         "minimum_samples": 30,
-        "stop_first": 0,
+        "stop_first": 1,
         "target_first": 0,
         "timeouts": 0,
         "ambiguous": 0,
         "observed_rate_bounds": [
-          null,
-          null
+          1.0,
+          1.0
         ],
         "wilson_95_interval": [
-          null,
-          null
+          0.20654931437723745,
+          1
         ],
         "mean_initial_leg_net_return_pct_bounds": [
-          null,
-          null
+          -0.9094331756245325,
+          -0.9094331756245325
         ],
         "definition": "首次止盈前先触及初始止损；假设信号后下一根15m开盘仍在入场区，最长观察指定小时数",
         "limitations": "历史模拟频率，非真实成交或校准胜率；不含资金费/精确强平；24h去重不能消除市场相关性"
