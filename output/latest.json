@@ -2,140 +2,140 @@
   "schema_version": 8,
   "instrument": "OPENAI-USDT-SWAP",
   "strategy_version": "risk_v10",
-  "generated_at_utc": "2026-12-24T15:46:43.739797+00:00",
-  "generated_at_sgt": "2026-12-24T23:46:43.739955+08:00",
+  "generated_at_utc": "2026-12-24T17:40:37.051571+00:00",
+  "generated_at_sgt": "2026-12-25T01:40:37.051729+08:00",
   "ticker": {
-    "last": 148.39,
-    "lastSz": 0.01,
-    "askPx": 148.4,
-    "askSz": 0.63,
-    "bidPx": 148.37,
-    "bidSz": 0.13,
-    "open24h": 147.03,
-    "high24h": 149.9,
+    "last": 149.78,
+    "lastSz": 0.1,
+    "askPx": 149.83,
+    "askSz": 0.01,
+    "bidPx": 149.79,
+    "bidSz": 0.17,
+    "open24h": 147.08,
+    "high24h": 150.76,
     "low24h": 144.86,
-    "vol24h": 6102.42,
-    "volCcy24h": 6102.42,
-    "ts": 1798127202375
+    "vol24h": 6678.67,
+    "volCcy24h": 6678.67,
+    "ts": 1798134036069
   },
   "summary": {
-    "regime": "mixed",
+    "regime": "bullish_alignment",
     "timeframe_trends": {
-      "15m": "neutral",
+      "15m": "bullish",
       "1H": "neutral",
       "4H": "bullish"
     }
   },
   "frames": {
     "15m": {
-      "asof_ts": 1798126200000,
-      "close": 148.32,
-      "open": 148.69,
-      "low": 148.18,
-      "high": 148.75,
-      "ma5": 148.59,
-      "ma10": 147.149,
-      "ma20": 148.0005,
-      "boll_mid": 148.0005,
-      "boll_upper": 150.756537,
-      "boll_lower": 145.244463,
-      "rsi6": 57.375,
-      "rsi12": 53.286,
-      "rsi24": 51.991,
-      "macd_diff": -0.093421,
-      "macd_dea": -0.243274,
-      "macd_hist_okx": 0.299706,
-      "atr10": 0.851121,
-      "ma20_extension_atr": 0.375,
-      "supertrend_10_3": 146.032143,
+      "asof_ts": 1798132500000,
+      "close": 150.25,
+      "open": 150.27,
+      "low": 149.74,
+      "high": 150.38,
+      "ma5": 149.676,
+      "ma10": 149.202,
+      "ma20": 148.131,
+      "boll_mid": 148.131,
+      "boll_upper": 151.184378,
+      "boll_lower": 145.077622,
+      "rsi6": 76.08,
+      "rsi12": 66.303,
+      "rsi24": 60.807,
+      "macd_diff": 0.467518,
+      "macd_dea": 0.179146,
+      "macd_hist_okx": 0.576744,
+      "atr10": 0.792794,
+      "ma20_extension_atr": 2.673,
+      "supertrend_10_3": 147.800686,
       "supertrend_direction": "up",
-      "volume_quote": 9110.382,
-      "volume_20_avg": 15293.187,
-      "volume_ratio_vs_20": 0.596,
-      "recent_high": 149.9,
+      "volume_quote": 16083.566,
+      "volume_20_avg": 23585.81,
+      "volume_ratio_vs_20": 0.682,
+      "recent_high": 150.76,
       "recent_low": 144.86,
       "structure": {
-        "label": "LH_LL",
+        "label": "contracting",
         "last_highs": [
           149.63,
           149.38,
           149.12
         ],
         "last_lows": [
-          149.01,
-          148.97,
-          144.86
+          144.86,
+          148.16,
+          148.84
         ]
       },
-      "trend": "neutral"
+      "trend": "bullish"
     },
     "1H": {
-      "asof_ts": 1798120800000,
-      "close": 148.86,
-      "open": 145.62,
-      "low": 145.39,
-      "high": 149.12,
-      "ma5": 148.174,
-      "ma10": 148.328,
-      "ma20": 148.056,
-      "boll_mid": 148.056,
-      "boll_upper": 149.775272,
-      "boll_lower": 146.336728,
-      "rsi6": 56.94,
-      "rsi12": 58.073,
-      "rsi24": 59.261,
-      "macd_diff": 0.795847,
-      "macd_dea": 1.022367,
-      "macd_hist_okx": -0.453039,
-      "atr10": 1.4257,
-      "ma20_extension_atr": 0.564,
+      "asof_ts": 1798128000000,
+      "close": 149.77,
+      "open": 148.89,
+      "low": 148.8,
+      "high": 150.0,
+      "ma5": 148.266,
+      "ma10": 148.608,
+      "ma20": 148.2375,
+      "boll_mid": 148.2375,
+      "boll_upper": 150.081679,
+      "boll_lower": 146.393321,
+      "rsi6": 63.731,
+      "rsi12": 62.253,
+      "rsi24": 61.596,
+      "macd_diff": 0.872456,
+      "macd_dea": 0.957251,
+      "macd_hist_okx": -0.169589,
+      "atr10": 1.353117,
+      "ma20_extension_atr": 1.133,
       "supertrend_10_3": 150.224001,
       "supertrend_direction": "down",
-      "volume_quote": 105315.255,
-      "volume_20_avg": 35325.195,
-      "volume_ratio_vs_20": 2.981,
-      "recent_high": 149.9,
-      "recent_low": 137.1,
+      "volume_quote": 75201.337,
+      "volume_20_avg": 36850.732,
+      "volume_ratio_vs_20": 2.041,
+      "recent_high": 150.0,
+      "recent_low": 139.53,
       "structure": {
-        "label": "contracting",
+        "label": "LH_LL",
         "last_highs": [
           147.55,
           149.9,
           149.63
         ],
         "last_lows": [
-          141.86,
           145.82,
-          146.85
+          146.85,
+          144.86
         ]
       },
       "trend": "neutral"
     },
     "4H": {
-      "asof_ts": 1798099200000,
-      "close": 149.07,
-      "open": 148.6,
-      "low": 148.52,
-      "high": 149.63,
-      "ma5": 148.188,
-      "ma10": 145.908,
-      "ma20": 144.0155,
-      "boll_mid": 144.0155,
-      "boll_upper": 150.154127,
-      "boll_lower": 137.876873,
-      "rsi6": 72.521,
-      "rsi12": 67.549,
-      "rsi24": 63.623,
-      "macd_diff": 2.587999,
-      "macd_dea": 2.209647,
-      "macd_hist_okx": 0.756704,
-      "atr10": 2.591257,
-      "ma20_extension_atr": 1.951,
+      "asof_ts": 1798113600000,
+      "close": 148.85,
+      "open": 149.06,
+      "low": 144.86,
+      "high": 149.38,
+      "ma5": 148.492,
+      "ma10": 146.491,
+      "ma20": 144.4155,
+      "boll_mid": 144.4155,
+      "boll_upper": 150.717336,
+      "boll_lower": 138.113664,
+      "rsi6": 70.045,
+      "rsi12": 66.549,
+      "rsi24": 63.172,
+      "macd_diff": 2.62083,
+      "macd_dea": 2.291883,
+      "macd_hist_okx": 0.657892,
+      "atr10": 2.784132,
+      "ma20_extension_atr": 1.593,
       "supertrend_10_3": 141.301228,
       "supertrend_direction": "up",
-      "volume_quote": 95849.268,
-      "volume_20_avg": 173529.536,
-      "volume_ratio_vs_20": 0.552,
+      "volume_quote": 315391.345,
+      "volume_20_avg": 183076.73,
+      "volume_ratio_vs_20": 1.723,
       "recent_high": 149.9,
       "recent_low": 129.98,
       "structure": {
@@ -157,58 +157,56 @@
   "levels": {
     "supports": [
       {
-        "level": 148.1282,
-        "sources": [
-          "15m MA20",
-          "1H MA20",
-          "1H MA10"
-        ],
-        "strength": 3
-      },
-      {
-        "level": 147.149,
+        "level": 149.202,
         "sources": [
           "15m MA10"
         ],
         "strength": 1
       },
       {
-        "level": 146.0923,
+        "level": 148.608,
         "sources": [
-          "4H MA10",
+          "1H MA10"
+        ],
+        "strength": 1
+      },
+      {
+        "level": 148.0564,
+        "sources": [
           "15m SuperTrend",
-          "1H BOLL lower"
+          "15m MA20",
+          "1H MA20"
         ],
         "strength": 3
       },
       {
-        "level": 145.0522,
+        "level": 146.4422,
         "sources": [
-          "15m recent low",
-          "15m BOLL lower"
+          "1H BOLL lower",
+          "4H MA10"
         ],
         "strength": 2
       }
     ],
     "resistances": [
       {
-        "level": 149.9756,
+        "level": 150.0514,
         "sources": [
-          "1H BOLL upper",
-          "15m recent high",
-          "1H recent high",
           "4H recent high",
-          "4H BOLL upper",
+          "1H recent high",
+          "1H BOLL upper",
           "1H SuperTrend"
         ],
-        "strength": 6
+        "strength": 4
       },
       {
-        "level": 150.7565,
+        "level": 150.8872,
         "sources": [
+          "4H BOLL upper",
+          "15m recent high",
           "15m BOLL upper"
         ],
-        "strength": 1
+        "strength": 3
       }
     ]
   },
@@ -216,75 +214,74 @@
     "state": "观望",
     "signal_conflict": false,
     "bias": "mixed",
-    "score": 0,
-    "support_primary": 148.1282,
-    "support_secondary": 147.149,
-    "resistance_primary": 149.9756,
-    "resistance_secondary": 150.7565,
-    "invalidation_level": 148.1282,
+    "score": 2,
+    "support_primary": 149.202,
+    "support_secondary": 148.608,
+    "resistance_primary": 150.0514,
+    "resistance_secondary": 150.8872,
+    "invalidation_level": 148.608,
     "limit_order_zone": [
-      148.250776,
-      148.931673
+      149.043441,
+      149.677676
     ],
     "confirmed_entry_zone": [
-      148.421,
-      148.931673
+      149.202,
+      149.677676
     ],
     "low_risk_entry": {
-      "buy_score": 39.3,
-      "entry_score": 72.2,
-      "location_score": 98.2,
-      "support_quality": 46.0,
-      "resistance_validity": 100.0,
+      "buy_score": 40.5,
+      "entry_score": 30.3,
+      "location_score": 63.5,
+      "support_quality": 38.0,
+      "resistance_validity": 87.0,
       "entry_state": "WAIT",
       "entry_mode": null,
       "entry_label": "WAIT",
-      "support_anchor": 148.421,
+      "support_anchor": 149.202,
       "support_anchor_sources": [
-        "15m SuperTrend",
-        "15m MA20"
+        "15m MA10"
       ],
-      "support_distance_atr": -0.036423,
-      "support_distance_score": 98.2,
+      "support_distance_atr": 0.729067,
+      "support_distance_score": 63.5,
       "limit_order_zone": [
-        148.250776,
-        148.931673
+        149.043441,
+        149.677676
       ],
       "confirmed_entry_zone": [
-        148.421,
-        148.931673
+        149.202,
+        149.677676
       ],
       "limit_order_allowed": false,
       "limit_order_note": "区域仅供观察，必须entry_state=PROBE且通过风险检查才是小仓候选；同步维护probe_stop，不等同正式买入",
       "probe_entry_price": null,
-      "probe_stop": 147.782659,
-      "probe_stop_distance": 0.607341,
-      "probe_rr": 2.6107,
-      "probe_risk_pct_of_entry": 0.4093,
-      "probe_position_size_class": "small",
-      "probe_size_multiplier": 1.0,
-      "microstructure_stop": 147.782659,
-      "structural_stop": 147.957976,
-      "stop_basis": "ATR_BUFFER",
-      "invalidation_level": 148.1282,
+      "probe_stop": 148.449441,
+      "probe_stop_distance": 1.330559,
+      "probe_rr": 0.204,
+      "probe_risk_pct_of_entry": 0.8883,
+      "probe_position_size_class": "micro",
+      "probe_size_multiplier": 0.4469,
+      "microstructure_stop": 148.607405,
+      "structural_stop": 148.449441,
+      "stop_basis": "STRUCTURE_BUFFER",
+      "invalidation_level": 148.608,
       "support_role_flip_invalidated": false,
-      "risk_reward_ratio": 6.0565,
-      "risk_reward_target": 149.9756,
+      "risk_reward_ratio": 0.2316,
+      "risk_reward_target": 150.0514,
       "has_position": false,
-      "breakout_level": null,
-      "breakout_ts": null,
+      "breakout_level": 149.9756,
+      "breakout_ts": 1798132500000,
       "hard_no_chase": false,
-      "ma20_extension_atr": 0.458,
-      "chase_penalty": 0,
-      "probe_signal_count": 3,
+      "ma20_extension_atr": 2.08,
+      "chase_penalty": 25,
+      "probe_signal_count": 2,
       "net_probe": {
         "valid": true,
-        "net_rr": 1.424699,
-        "stop_loss_pct": 0.608878,
-        "target_gain_pct": 0.867467,
-        "break_even_target_first_rate": 0.412422,
-        "gross_stop_distance_pct": 0.409287,
-        "cost_to_gross_risk": 0.487655,
+        "net_rr": -0.017456,
+        "stop_loss_pct": 1.087454,
+        "target_gain_pct": -0.018982,
+        "break_even_target_first_rate": null,
+        "gross_stop_distance_pct": 0.888342,
+        "cost_to_gross_risk": 0.224138,
         "fee_bps_per_side": 5,
         "slippage_bps_per_side": 5,
         "funding_included": false,
@@ -292,12 +289,12 @@
       },
       "net_confirmed": {
         "valid": true,
-        "net_rr": 2.305557,
-        "stop_loss_pct": 0.376251,
-        "target_gain_pct": 0.867467,
-        "break_even_target_first_rate": 0.302521,
-        "gross_stop_distance_pct": 0.176427,
-        "cost_to_gross_risk": 1.132613,
+        "net_rr": -0.019336,
+        "stop_loss_pct": 0.981698,
+        "target_gain_pct": -0.018982,
+        "break_even_target_first_rate": null,
+        "gross_stop_distance_pct": 0.782481,
+        "cost_to_gross_risk": 0.254597,
         "fee_bps_per_side": 5,
         "slippage_bps_per_side": 5,
         "funding_included": false,
@@ -306,12 +303,12 @@
       "cost_sensitivity": [
         {
           "valid": true,
-          "net_rr": 2.020162,
-          "stop_loss_pct": 0.489123,
-          "target_gain_pct": 0.988108,
-          "break_even_target_first_rate": 0.331108,
-          "gross_stop_distance_pct": 0.409287,
-          "cost_to_gross_risk": 0.195062,
+          "net_rr": 0.104471,
+          "stop_loss_pct": 0.967987,
+          "target_gain_pct": 0.101127,
+          "break_even_target_first_rate": 0.905411,
+          "gross_stop_distance_pct": 0.888342,
+          "cost_to_gross_risk": 0.089655,
           "fee_bps_per_side": 2,
           "slippage_bps_per_side": 2,
           "funding_included": false,
@@ -319,12 +316,12 @@
         },
         {
           "valid": true,
-          "net_rr": 1.424699,
-          "stop_loss_pct": 0.608878,
-          "target_gain_pct": 0.867467,
-          "break_even_target_first_rate": 0.412422,
-          "gross_stop_distance_pct": 0.409287,
-          "cost_to_gross_risk": 0.487655,
+          "net_rr": -0.017456,
+          "stop_loss_pct": 1.087454,
+          "target_gain_pct": -0.018982,
+          "break_even_target_first_rate": null,
+          "gross_stop_distance_pct": 0.888342,
+          "cost_to_gross_risk": 0.224138,
           "fee_bps_per_side": 5,
           "slippage_bps_per_side": 5,
           "funding_included": false,
@@ -332,33 +329,33 @@
         },
         {
           "valid": true,
-          "net_rr": 0.824273,
-          "stop_loss_pct": 0.808468,
-          "target_gain_pct": 0.666399,
-          "break_even_target_first_rate": 0.548164,
-          "gross_stop_distance_pct": 0.409287,
-          "cost_to_gross_risk": 0.97531,
+          "net_rr": -0.170348,
+          "stop_loss_pct": 1.286565,
+          "target_gain_pct": -0.219163,
+          "break_even_target_first_rate": null,
+          "gross_stop_distance_pct": 0.888342,
+          "cost_to_gross_risk": 0.448277,
           "fee_bps_per_side": 10,
           "slippage_bps_per_side": 10,
           "funding_included": false,
           "account_return": false
         }
       ],
-      "first_breakout_wait": false,
+      "first_breakout_wait": true,
       "rules": {
-        "near_support": true,
+        "near_support": false,
         "valid_atr": true,
         "pullback_touch": false,
-        "risk_reward_ok": true,
+        "risk_reward_ok": false,
         "near_support_probe": true,
         "near_support_setup": true,
         "decisive_break": false,
-        "reclaimed_support": false,
+        "reclaimed_support": true,
         "confirmed_candle_reclaim": false,
         "15m_HL": false,
         "15m_supertrend_up": true,
         "15m_macd_positive": true,
-        "15m_rsi_probe_ok": true,
+        "15m_rsi_probe_ok": false,
         "volume_ratio_ge_probe": false,
         "volume_ratio_ge_confirm": false,
         "probe_candidate": false,
@@ -400,9 +397,11 @@
         "add_rr_min": 2.0
       },
       "risk_reason_codes": [
-        "SUPPORT_NOT_RECLAIMED",
         "NO_CONFIRMED_CANDLE_RECLAIM",
-        "WEAK_VOLUME"
+        "FIRST_BREAKOUT_WAIT_RETEST",
+        "WEAK_VOLUME",
+        "INSUFFICIENT_NET_REWARD",
+        "STRUCTURAL_STOP_REQUIRES_REDUCED_SIZE"
       ],
       "stop_risk": {
         "4": {
@@ -456,56 +455,54 @@
       }
     },
     "low_risk_short": {
-      "sell_score": 60.0,
-      "entry_score": 37.4,
-      "location_score": 6.9,
-      "resistance_quality": 100.0,
-      "support_validity": 54.0,
+      "sell_score": 56.3,
+      "entry_score": 66.8,
+      "location_score": 82.9,
+      "resistance_quality": 87.0,
+      "support_validity": 38.0,
       "entry_state": "WAIT",
-      "resistance_anchor": 149.9756,
+      "resistance_anchor": 150.0514,
       "resistance_anchor_sources": [
-        "1H BOLL upper",
-        "15m recent high",
-        "1H recent high",
         "4H recent high",
-        "4H BOLL upper",
+        "1H recent high",
+        "1H BOLL upper",
         "1H SuperTrend"
       ],
-      "resistance_distance_atr": 1.862955,
+      "resistance_distance_atr": 0.342334,
       "short_order_zone": [
-        149.464927,
-        150.145824
+        149.575724,
+        150.209959
       ],
       "confirmed_short_zone": [
-        149.464927,
-        149.9756
+        149.575724,
+        150.0514
       ],
       "short_order_allowed": false,
       "short_entry_price": null,
-      "short_stop": 150.926724,
-      "short_stop_distance": 2.536724,
-      "short_rr": 0.1032,
-      "short_risk_pct_of_entry": 1.7095,
+      "short_stop": 151.045759,
+      "short_stop_distance": 1.265759,
+      "short_rr": 0.4566,
+      "short_risk_pct_of_entry": 0.8451,
       "short_position_size_class": "micro",
-      "short_size_multiplier": 0.2516,
-      "microstructure_stop": 150.613941,
-      "structural_stop": 150.926724,
+      "short_size_multiplier": 0.4698,
+      "microstructure_stop": 150.645995,
+      "structural_stop": 151.045759,
       "stop_basis": "STRUCTURE_BUFFER",
-      "invalidation_level": 150.7565,
-      "take_profit_target": 148.1282,
+      "invalidation_level": 150.8872,
+      "take_profit_target": 149.202,
       "has_short_position": false,
-      "hard_no_chase": true,
-      "ma20_extension_atr": 0.458,
+      "hard_no_chase": false,
+      "ma20_extension_atr": 2.08,
       "chase_penalty": 0,
       "probe_signal_count": 0,
       "net_probe": {
         "valid": true,
-        "net_rr": -0.012242,
-        "stop_loss_pct": 1.911208,
-        "target_gain_pct": -0.023397,
-        "break_even_target_first_rate": null,
-        "gross_stop_distance_pct": 1.709498,
-        "cost_to_gross_risk": 0.117993,
+        "net_rr": 0.178106,
+        "stop_loss_pct": 1.045924,
+        "target_gain_pct": 0.186285,
+        "break_even_target_first_rate": 0.84882,
+        "gross_stop_distance_pct": 0.845079,
+        "cost_to_gross_risk": 0.237664,
         "fee_bps_per_side": 5,
         "slippage_bps_per_side": 5,
         "funding_included": false,
@@ -513,12 +510,12 @@
       },
       "net_confirmed": {
         "valid": true,
-        "net_rr": -0.012242,
-        "stop_loss_pct": 1.911208,
-        "target_gain_pct": -0.023397,
-        "break_even_target_first_rate": null,
-        "gross_stop_distance_pct": 1.709498,
-        "cost_to_gross_risk": 0.117993,
+        "net_rr": 0.178106,
+        "stop_loss_pct": 1.045924,
+        "target_gain_pct": 0.186285,
+        "break_even_target_first_rate": 0.84882,
+        "gross_stop_distance_pct": 0.845079,
+        "cost_to_gross_risk": 0.237664,
         "fee_bps_per_side": 5,
         "slippage_bps_per_side": 5,
         "funding_included": false,
@@ -527,12 +524,12 @@
       "cost_sensitivity": [
         {
           "valid": true,
-          "net_rr": 0.053904,
-          "stop_loss_pct": 1.790182,
-          "target_gain_pct": 0.096498,
-          "break_even_target_first_rate": 0.948853,
-          "gross_stop_distance_pct": 1.709498,
-          "cost_to_gross_risk": 0.047197,
+          "net_rr": 0.33072,
+          "stop_loss_pct": 0.925417,
+          "target_gain_pct": 0.306054,
+          "break_even_target_first_rate": 0.751473,
+          "gross_stop_distance_pct": 0.845079,
+          "cost_to_gross_risk": 0.095066,
           "fee_bps_per_side": 2,
           "slippage_bps_per_side": 2,
           "funding_included": false,
@@ -540,12 +537,12 @@
         },
         {
           "valid": true,
-          "net_rr": -0.012242,
-          "stop_loss_pct": 1.911208,
-          "target_gain_pct": -0.023397,
-          "break_even_target_first_rate": null,
-          "gross_stop_distance_pct": 1.709498,
-          "cost_to_gross_risk": 0.117993,
+          "net_rr": 0.178106,
+          "stop_loss_pct": 1.045924,
+          "target_gain_pct": 0.186285,
+          "break_even_target_first_rate": 0.84882,
+          "gross_stop_distance_pct": 0.845079,
+          "cost_to_gross_risk": 0.237664,
           "fee_bps_per_side": 5,
           "slippage_bps_per_side": 5,
           "funding_included": false,
@@ -553,12 +550,12 @@
         },
         {
           "valid": true,
-          "net_rr": -0.105645,
-          "stop_loss_pct": 2.112917,
-          "target_gain_pct": -0.22322,
+          "net_rr": -0.010691,
+          "stop_loss_pct": 1.246769,
+          "target_gain_pct": -0.013329,
           "break_even_target_first_rate": null,
-          "gross_stop_distance_pct": 1.709498,
-          "cost_to_gross_risk": 0.235987,
+          "gross_stop_distance_pct": 0.845079,
+          "cost_to_gross_risk": 0.475329,
           "fee_bps_per_side": 10,
           "slippage_bps_per_side": 10,
           "funding_included": false,
@@ -566,12 +563,12 @@
         }
       ],
       "rules": {
-        "near_resistance": false,
-        "near_resistance_probe": false,
-        "near_resistance_setup": false,
+        "near_resistance": true,
+        "near_resistance_probe": true,
+        "near_resistance_setup": true,
         "decisive_breakout": false,
         "rejected_resistance": true,
-        "15m_LH_LL": true,
+        "15m_LH_LL": false,
         "15m_supertrend_down": false,
         "15m_macd_negative": false,
         "15m_rsi_short_probe_ok": false,
@@ -605,7 +602,6 @@
         "short_add_rr_min": 2.0
       },
       "risk_reason_codes": [
-        "HARD_NO_CHASE",
         "COUNTER_4H_TREND",
         "WEAK_VOLUME",
         "INSUFFICIENT_NET_REWARD",
@@ -676,8 +672,8 @@
       "confirmed_buy": {
         "enabled": false,
         "condition": "回踩强支撑完成结构确认，或突破后回踩原阻力完成确认；禁止第一次突破追涨",
-        "trigger_above": 149.9756,
-        "confirmation_above": 150.7565
+        "trigger_above": 150.0514,
+        "confirmation_above": 150.8872
       },
       "add": {
         "enabled": false,
@@ -701,8 +697,8 @@
       "short_confirmed": {
         "enabled": false,
         "condition": "阻力附近形成LH/LL + SuperTrend向下 + MACD负 + 放量确认",
-        "trigger_below": 149.9756,
-        "take_profit_target": 148.1282
+        "trigger_below": 150.0514,
+        "take_profit_target": 149.202
       },
       "short_add": {
         "enabled": false,
@@ -711,15 +707,15 @@
       },
       "reduce_risk": {
         "condition": "15m有效跌破第一支撑且1H继续弱势；跌破第二支撑视为结构进一步恶化",
-        "trigger_below": 148.1282,
-        "hard_invalidation_below": 148.1282
+        "trigger_below": 149.202,
+        "hard_invalidation_below": 148.608
       }
     },
     "reason_codes": [
       "4H_ST_up",
       "1H_neutral",
-      "15m_neutral",
-      "15m_structure_LH_LL",
+      "15m_bullish",
+      "15m_structure_contracting",
       "1H_MACD_NEG",
       "NO_DIRECTION_CONFLICT",
       "ENTRY_WAIT",
@@ -748,18 +744,19 @@
   },
   "risk_assessment": {
     "warnings": [
+      "LONG_FIRST_BREAKOUT_WAIT_RETEST",
+      "LONG_INSUFFICIENT_NET_REWARD",
       "LONG_NO_CONFIRMED_CANDLE_RECLAIM",
-      "LONG_SUPPORT_NOT_RECLAIMED",
+      "LONG_STRUCTURAL_STOP_REQUIRES_REDUCED_SIZE",
       "LONG_WEAK_VOLUME",
       "SHORT_COUNTER_4H_TREND",
-      "SHORT_HARD_NO_CHASE",
       "SHORT_INSUFFICIENT_NET_REWARD",
       "SHORT_STRUCTURAL_STOP_REQUIRES_REDUCED_SIZE",
       "SHORT_WEAK_VOLUME"
     ],
     "rhythm": {
       "long": {
-        "signal_id": "risk_v10:long:1798126200000:148.421:WAIT",
+        "signal_id": "risk_v10:long:1798132500000:149.202:WAIT",
         "new_actionable_signal": false,
         "candidate_state": "WAIT",
         "repeat_signal_is_not_new_order": true,
@@ -767,7 +764,7 @@
         "add_requires_total_risk_budget_check": true
       },
       "short": {
-        "signal_id": "risk_v10:short:1798126200000:149.9756:WAIT",
+        "signal_id": "risk_v10:short:1798132500000:150.0514:WAIT",
         "new_actionable_signal": false,
         "candidate_state": "WAIT",
         "repeat_signal_is_not_new_order": true,
@@ -776,7 +773,7 @@
       }
     },
     "validation_status": "research_only_not_proven_profitable",
-    "price": 148.39,
+    "price": 149.78,
     "cost_assumption": "每边手续费5bps+滑点5bps；同时输出2/5/10bps敏感性，资金费未计入",
     "position_risk_note": "亏损百分比按名义持仓计算，不是账户权益亏损；账户风险需真实仓位及总权益",
     "account_risk_formula": "账户计划亏损%=名义持仓占权益%×stop_loss_pct/100；杠杆不再重复相乘；跳空及强平可能突破计划值",
@@ -785,12 +782,12 @@
   },
   "performance_tracking": {
     "schema_version": 3,
-    "updated_at_utc": "2026-12-24T15:46:43.739797+00:00",
+    "updated_at_utc": "2026-12-24T17:40:37.051571+00:00",
     "instrument": "OPENAI-USDT-SWAP",
     "tracking_start_utc": "2026-09-28T03:08:00+00:00",
     "historical_rows_preserved": 13,
-    "decision_samples_raw": 651,
-    "decision_samples": 651,
+    "decision_samples_raw": 652,
+    "decision_samples": 652,
     "actionable_observations_raw": 11,
     "actionable_samples": 11,
     "independent_signal_lifecycles": 7,
@@ -800,27 +797,27 @@
       "0.5": {
         "samples": 7,
         "win_rate": 0.5714,
-        "avg_return_pct": 0.194096
+        "avg_return_pct": -0.084377
       },
       "1": {
         "samples": 7,
         "win_rate": 0.5714,
-        "avg_return_pct": 0.194096
+        "avg_return_pct": -0.084377
       },
       "4": {
         "samples": 7,
         "win_rate": 0.5714,
-        "avg_return_pct": 0.194096
+        "avg_return_pct": -0.084377
       },
       "12": {
         "samples": 7,
         "win_rate": 0.5714,
-        "avg_return_pct": 0.194096
+        "avg_return_pct": -0.084377
       },
       "24": {
         "samples": 7,
         "win_rate": 0.5714,
-        "avg_return_pct": 0.194096
+        "avg_return_pct": -0.084377
       }
     },
     "notes": [
@@ -946,22 +943,18 @@
   "change": {
     "material": true,
     "reasons": [
-      "entry_score_crossed_58:29.1->72.2",
-      "entry_score_crossed_68:29.1->72.2",
-      "entry_score_crossed_70:29.1->72.2",
-      "limit_order_zone_changed:[148.356569, 148.614294]->[148.250776, 148.931673]",
-      "confirmed_entry_zone_changed:[148.421, 148.614294]->[148.421, 148.931673]",
-      "hard_no_chase:True->False",
-      "bias:bullish->mixed",
-      "short_hard_no_chase:False->True",
-      "risk_warnings_changed:LONG_HARD_NO_CHASE,LONG_INSUFFICIENT_NET_REWARD,LONG_STRUCTURAL_STOP_REQUIRES_REDUCED_SIZE,LONG_SUPPORT_NOT_RECLAIMED,SHORT_HARD_NO_CHASE",
-      "1H_trend:bullish->neutral",
-      "price_crossed_support_down:148.421",
-      "score_change:5->0"
+      "entry_score_crossed_58:72.2->30.3",
+      "entry_score_crossed_68:72.2->30.3",
+      "entry_score_crossed_70:72.2->30.3",
+      "limit_order_zone_changed:[148.250776, 148.931673]->[149.043441, 149.677676]",
+      "confirmed_entry_zone_changed:[148.421, 148.931673]->[149.202, 149.677676]",
+      "short_hard_no_chase:True->False",
+      "risk_warnings_changed:LONG_FIRST_BREAKOUT_WAIT_RETEST,LONG_INSUFFICIENT_NET_REWARD,LONG_STRUCTURAL_STOP_REQUIRES_REDUCED_SIZE,LONG_SUPPORT_NOT_RECLAIMED,SHORT_HARD_NO_CHASE",
+      "support_shift:148.1282->149.202"
     ],
-    "level_tolerance": 0.638341,
-    "previous_generated_at": "2026-12-24T18:57:40.137375+08:00",
-    "previous_price": 149.12,
-    "current_price": 148.39
+    "level_tolerance": 0.59912,
+    "previous_generated_at": "2026-12-24T23:46:43.739955+08:00",
+    "previous_price": 148.39,
+    "current_price": 149.78
   }
 }
