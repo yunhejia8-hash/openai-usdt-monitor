@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
-  "updated_at_utc": "2026-12-29T11:28:25.802259+00:00",
+  "updated_at_utc": "2026-12-29T17:34:45.804414+00:00",
   "instrument": "OPENAI-USDT-SWAP",
   "tracking_start_utc": "2026-09-28T03:08:00+00:00",
   "historical_rows_preserved": 13,
-  "decision_samples_raw": 691,
-  "decision_samples": 691,
+  "decision_samples_raw": 692,
+  "decision_samples": 692,
   "actionable_observations_raw": 12,
   "actionable_samples": 12,
   "independent_signal_lifecycles": 8,
@@ -15,27 +15,27 @@
     "0.5": {
       "samples": 8,
       "win_rate": 0.25,
-      "avg_return_pct": -2.873043
+      "avg_return_pct": -2.768616
     },
     "1": {
       "samples": 8,
       "win_rate": 0.25,
-      "avg_return_pct": -2.808734
+      "avg_return_pct": -2.704307
     },
     "4": {
       "samples": 8,
       "win_rate": 0.25,
-      "avg_return_pct": -2.898945
+      "avg_return_pct": -2.794518
     },
     "12": {
       "samples": 8,
       "win_rate": 0.25,
-      "avg_return_pct": -3.365183
+      "avg_return_pct": -3.260756
     },
     "24": {
       "samples": 8,
       "win_rate": 0.25,
-      "avg_return_pct": -3.169578
+      "avg_return_pct": -3.06515
     }
   },
   "notes": [
@@ -104,23 +104,23 @@
       "4": {
         "status": "insufficient_samples",
         "probability_estimate": null,
-        "samples": 2,
+        "samples": 1,
         "minimum_samples": 30,
-        "stop_first": 1,
+        "stop_first": 0,
         "target_first": 0,
         "timeouts": 1,
         "ambiguous": 0,
         "observed_rate_bounds": [
-          0.5,
-          0.5
+          0.0,
+          0.0
         ],
         "wilson_95_interval": [
-          0.09453120573423074,
-          0.9054687942657693
+          0,
+          0.7934506856227626
         ],
         "mean_initial_leg_net_return_pct_bounds": [
-          -0.6437734688324864,
-          -0.6437734688324864
+          0.050060560181668504,
+          0.050060560181668504
         ],
         "definition": "首次止盈前先触及初始止损；假设信号后下一根15m开盘仍在入场区，最长观察指定小时数",
         "limitations": "历史模拟频率，非真实成交或校准胜率；不含资金费/精确强平；24h去重不能消除市场相关性"
@@ -128,23 +128,23 @@
       "24": {
         "status": "insufficient_samples",
         "probability_estimate": null,
-        "samples": 2,
+        "samples": 1,
         "minimum_samples": 30,
         "stop_first": 1,
-        "target_first": 1,
+        "target_first": 0,
         "timeouts": 0,
         "ambiguous": 0,
         "observed_rate_bounds": [
-          0.5,
-          0.5
+          1.0,
+          1.0
         ],
         "wilson_95_interval": [
-          0.09453120573423074,
-          0.9054687942657693
+          0.20654931437723745,
+          1
         ],
         "mean_initial_leg_net_return_pct_bounds": [
-          0.20203591814069344,
-          0.20203591814069344
+          -0.9094331756245325,
+          -0.9094331756245325
         ],
         "definition": "首次止盈前先触及初始止损；假设信号后下一根15m开盘仍在入场区，最长观察指定小时数",
         "limitations": "历史模拟频率，非真实成交或校准胜率；不含资金费/精确强平；24h去重不能消除市场相关性"
