@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
-  "updated_at_utc": "2027-01-01T10:14:30.733676+00:00",
+  "updated_at_utc": "2027-01-01T17:14:42.135768+00:00",
   "instrument": "OPENAI-USDT-SWAP",
   "tracking_start_utc": "2026-09-28T03:08:00+00:00",
   "historical_rows_preserved": 13,
-  "decision_samples_raw": 713,
-  "decision_samples": 713,
+  "decision_samples_raw": 714,
+  "decision_samples": 714,
   "actionable_observations_raw": 13,
   "actionable_samples": 13,
   "independent_signal_lifecycles": 9,
@@ -14,28 +14,28 @@
   "horizon_stats": {
     "0.5": {
       "samples": 9,
-      "win_rate": 0.5556,
-      "avg_return_pct": 0.762547
+      "win_rate": 0.4444,
+      "avg_return_pct": 0.741927
     },
     "1": {
       "samples": 9,
-      "win_rate": 0.5556,
-      "avg_return_pct": 0.768839
+      "win_rate": 0.4444,
+      "avg_return_pct": 0.741927
     },
     "4": {
       "samples": 9,
       "win_rate": 0.4444,
-      "avg_return_pct": 0.72637
+      "avg_return_pct": 0.740355
     },
     "12": {
       "samples": 9,
       "win_rate": 0.5556,
-      "avg_return_pct": 0.907256
+      "avg_return_pct": 0.92124
     },
     "24": {
       "samples": 9,
       "win_rate": 0.5556,
-      "avg_return_pct": 0.891526
+      "avg_return_pct": 0.905511
     }
   },
   "notes": [
@@ -104,23 +104,23 @@
       "4": {
         "status": "insufficient_samples",
         "probability_estimate": null,
-        "samples": 2,
+        "samples": 1,
         "minimum_samples": 30,
-        "stop_first": 1,
+        "stop_first": 0,
         "target_first": 0,
         "timeouts": 1,
         "ambiguous": 0,
         "observed_rate_bounds": [
-          0.5,
-          0.5
+          0.0,
+          0.0
         ],
         "wilson_95_interval": [
-          0.09453120573423074,
-          0.9054687942657693
+          0,
+          0.7934506856227626
         ],
         "mean_initial_leg_net_return_pct_bounds": [
-          -0.6437734688324864,
-          -0.6437734688324864
+          0.050060560181668504,
+          0.050060560181668504
         ],
         "definition": "首次止盈前先触及初始止损；假设信号后下一根15m开盘仍在入场区，最长观察指定小时数",
         "limitations": "历史模拟频率，非真实成交或校准胜率；不含资金费/精确强平；24h去重不能消除市场相关性"
@@ -128,23 +128,23 @@
       "24": {
         "status": "insufficient_samples",
         "probability_estimate": null,
-        "samples": 2,
+        "samples": 1,
         "minimum_samples": 30,
         "stop_first": 1,
-        "target_first": 1,
+        "target_first": 0,
         "timeouts": 0,
         "ambiguous": 0,
         "observed_rate_bounds": [
-          0.5,
-          0.5
+          1.0,
+          1.0
         ],
         "wilson_95_interval": [
-          0.09453120573423074,
-          0.9054687942657693
+          0.20654931437723745,
+          1
         ],
         "mean_initial_leg_net_return_pct_bounds": [
-          0.20203591814069344,
-          0.20203591814069344
+          -0.9094331756245325,
+          -0.9094331756245325
         ],
         "definition": "首次止盈前先触及初始止损；假设信号后下一根15m开盘仍在入场区，最长观察指定小时数",
         "limitations": "历史模拟频率，非真实成交或校准胜率；不含资金费/精确强平；24h去重不能消除市场相关性"
